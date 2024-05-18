@@ -5,7 +5,7 @@
 $ ./configure --with-astversion=16.20
 $ make
 $ make install
-copy quectel.conf to /etc/asterisk Change context and audio serial port as required</code></pre>
+copy quectel.conf to /etc/asterisk</code></pre>
 二、4G dongle测试<br>
 
 三、常见问题<br>
