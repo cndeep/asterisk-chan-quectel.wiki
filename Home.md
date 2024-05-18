@@ -1,7 +1,7 @@
 一、编译安装<br>
 1、依赖<br>
 2、安装<br>
-`.   $ ./bootstrap`
+`$ ./bootstrap`
 `$ ./configure --with-astversion=16.20`
 `$ make`
 `$ make install`
