@@ -1,12 +1,12 @@
 一.编译安装<br>
 二.4G dongle测试<br>
-|厂商    |型号        |固件 |接口                                    |中国移动|中国联通|中国电信|备注|
+|厂商    |型号        |接口                                    |中国移动|中国联通|中国电信|备注|
 |:----: |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Quectel|EC20 CEFAG  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no|收发短信在2、3g正常|
-|Quectel|EC20 CEFDG  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no|收发短信在2、3g正常|
-|Yuga   |CLM920_CN3  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no|收发短信在2、3g正常|
-|Simcom |sim7600     |    | | | | |缺少模块测试|
-|Fibocom|NL668_CN   |    | | | | |无语音|
+|Quectel|EC20 CEFAG  |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no|收发短信在2、3g正常|
+|Quectel|EC20 CEFDG  |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no|收发短信在2、3g正常|
+|Yuga   |CLM920_CN3  |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no|收发短信在2、3g正常|
+|Simcom |sim7600     | | | | |缺少模块测试|
+|Fibocom|NL668_CN    | | | | |无语音|
 <br>
 注：
   1、只有CLM920_CN3支持三网，CLM920_CN2只支持移动联通，CLM920_CN只支持移动. 
