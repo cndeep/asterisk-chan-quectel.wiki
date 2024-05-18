@@ -1,6 +1,6 @@
 一、编译安装<br>
-1.依赖<br>
-1.安装<br>
+> 1.依赖<br>
+> 1.安装<br>
   <pre><code>$ ./bootstrap
   $ ./configure --with-astversion=16.20
   $ make
