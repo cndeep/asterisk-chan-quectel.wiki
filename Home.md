@@ -14,7 +14,7 @@
 |Quectel|EC20 CEFDG  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|?|电信4G不能收发短信|
 |Yuga   |CLM920_CN3  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|?|电信4G不能收发短信|
 |Simcom |sim7600     |    | | | | |缺少模块测试|
-|Fibobom|NL668_CN   |    | | | | |无语音|
+|Fibocom|NL668_CN   |    | | | | |无语音|
 <br>
 注：
   1、只有CLM920_CN3支持三网，CLM920_CN2只支持移动联通，CLM920_CN只支持移动. 
