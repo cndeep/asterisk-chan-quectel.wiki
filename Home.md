@@ -2,7 +2,7 @@
 二.4G dongle测试<br>
 |厂商    |型号        |固件 |接口                                    |中国移动|中国联通|中国电信|备注|
 |:----: |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Quectel|EC20 CEFAG  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|Voice ok<br>sms not work|电信4G不能收发短信|
+|Quectel|EC20 CEFAG  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|Voice ok<br>sms No|电信4G不能收发短信|
 |Quectel|EC20 CEFDG  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|Voice ok|电信4G不能收发短信|
 |Yuga   |CLM920_CN3  |    |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|Voice ok|电信4G不能收发短信|
 |Simcom |sim7600     |    | | | | |缺少模块测试|
