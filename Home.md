@@ -10,7 +10,7 @@
 二、4G dongle测试<br>
 |厂商|型号|固件|接口|中国移动|中国联通|中国电信|备注|
 |----|----|----|----|----|----|----|----|
-|Quectel|EC20| | audio=/dev/ttyUSB1| | | | |
+|Quectel|EC20| | audio=/dev/ttyUSB1,data=/dev/ttyUSB2| | | | |
 |Yuga|CLM920| |audio=/dev/ttyUSB1 | | | | |
 |Simcom|sim7600| | audio=/dev/ttyUSB1| | | | |
 
