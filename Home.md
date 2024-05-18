@@ -6,7 +6,6 @@
   $ make
   $ make install
   copy quectel.conf to /etc/asterisk</code></pre>
-
 ***
 二、4G dongle测试<br>
 |厂商|型号|固件|接口|中国移动|中国联通|中国电信|备注|
