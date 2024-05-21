@@ -4,7 +4,7 @@
 |:----: |:----:|:----:|:----:|:----:|:----:|:----:|
 |Quectel|EC20 CEFAG  |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no|电信短信在2、3g正常|
 |Quectel|EC20 CEFDG  |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no|电信短信在2、3g正常|
-|Yuga   |CLM920_CN3  |audio=/dev/ttyUSB1<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no| |
+|Yuga   |CLM920_CN3  |audio=/dev/ttyUSB1？<br>data=/dev/ttyUSB2|Yes|Yes|voice ok<br>sms no| |
 |Simcom |sim7600     | ？| ？| ？|？ |缺少模块测试|
 |Fibocom|NL668_CN    | |no voice |no voice | |无语音|
 <br>
